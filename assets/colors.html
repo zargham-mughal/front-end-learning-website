@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Colors - Lab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <a href="index.html" class="logo">CSS LAB</a>
+    <div class="nav-links">
+        <ul>
+        <li><a href="../index.html" class="active">Home</a></li>
+        <li><a href="selectors.html" class="active">Selectors</a></li>
+        <li><a href="colors.html" class="active">Colors</a></li>
+        <li><a href="typography.html" class="active">Typography</a></li>
+        <li><a href="flexbox.html" class="active">Flexbox</a></li>
+        <li><a href="grid.html" class="active">Grid</a></li>
+        <li><a href="animation.html" class="active">Animations</a></li>
+        <li><a href="mediaquery.html" class="active">Responsiveness</a></li>
+        <li><a href="gradients.html" class="active">Gradients</a></li>
+        <li><a href="images.html" class="active">Images</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    <header>
+        <h1>Colors Lab</h1>
+        <p>Mastering color definitions and smooth gradients in CSS.</p>
+    </header>
+
+    <div class="lab-grid">
+        <div class="box">
+            <div class="box-header">Output</div>
+            <div class="output-content">
+                <div class="color-demo">
+                    <div class="swatch hex-box">HEX (#f43f5e)</div>
+                    <div class="swatch rgb-box">RGB(16, 185, 129)</div>
+                    <div class="swatch hsl-box">HSL(217, 91%, 60%)</div>
+                    <div class="swatch gradient-box">LINEAR GRADIENT</div>
+                </div>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-header">Code</div>
+            <div class="code-content">
+                <pre><code>/* HEX Color */
+.hex-box { background: #f43f5e; }
+
+/* RGB Color */
+.rgb-box { background: rgb(16, 185, 129); }
+
+/* HSL Color */
+.hsl-box { background: hsl(217, 91%, 60%); }
+
+/* Gradient */
+.gradient-box { 
+  background: linear-gradient(
+    135deg, 
+    #4f46e5, 
+    #06b6d4
+  );
+}</code></pre>
+            </div>
+        </div>
+    </div>
+</main>
+<a href="../index.html" class="to-home">Home</a>
+<footer>
+    <p>&copy; 2025 CSS Learning Lab. Built for web developers.</p>
+</footer>
+</body>
+</html>

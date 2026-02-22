@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors - Lab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <a href="index.html" class="logo">CSS LAB</a>
+    <div class="nav-links">
+        <ul>
+        <li><a href="../index.html" class="active">Home</a></li>
+        <li><a href="selectors.html" class="active">Selectors</a></li>
+        <li><a href="colors.html" class="active">Colors</a></li>
+        <li><a href="typography.html" class="active">Typography</a></li>
+        <li><a href="flexbox.html" class="active">Flexbox</a></li>
+        <li><a href="grid.html" class="active">Grid</a></li>
+        <li><a href="animation.html" class="active">Animations</a></li>
+        <li><a href="mediaquery.html" class="active">Responsiveness</a></li>
+        <li><a href="gradients.html" class="active">Gradients</a></li>
+        <li><a href="images.html" class="active">Images</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    <header>
+        <h1>Selectors Lab</h1>
+        <p>Targeting HTML elements with precision using Classes, IDs, and States.</p>
+    </header>
+
+    <div class="lab-grid">
+        <div class="box">
+            <div class="box-header">Output</div>
+            <div class="output-content">
+                <div class="selector-demo">
+                    <div class="element">Type Selector (div)</div>
+                    <div class="element highlight">Class Selector (.highlight)</div>
+                    <div id="special-item" class="element">ID Selector (#special-item)</div>
+                    <div class="element hover-box">Hover Me! (:hover)</div>
+                </div>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-header">Code</div>
+            <div class="code-content">
+<pre><code>/* Element Selector */
+div { border: 1px solid #e2e8f0; }
+
+/* Class Selector */
+.highlight { 
+  border: 2px solid #4f46e5;
+  background: #eef2ff; 
+}
+
+/* ID Selector */
+#special-item { 
+  background: #10b981; 
+}
+
+/* Pseudo-class */
+.hover-box:hover { 
+  background: #f43f5e; 
+}</code></pre>
+            </div>
+        </div>
+    </div>
+</main>
+<a href="../index.html" class="to-home">Home</a>
+<footer>
+    <p>&copy; 2025 CSS Learning Lab. Built for web developers.</p>
+</footer>
+</body>
+</html>
